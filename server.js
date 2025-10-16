@@ -7,6 +7,7 @@ const GoogleStrategy = require('passport-google-oauth20').Strategy;
 
 // 2. Expressアプリの初期化
 const app = express();
+app.set('trust proxy', 1);
 app.use(express.static('public')); // 'public' フォルダを静的ファイル置き場として提供
 const PORT = process.env.PORT || 5000;
 
