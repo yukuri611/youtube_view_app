@@ -5,28 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My YouTube Viewer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
 </head>
 
 <body>
-    <h1>My YouTube Viewer</h1>
-    <div id="auth-status">
-        <p>ようこそ、 <span id="user-name">Guest</span> さん</p>
-        <a href="/auth/google"><button>Googleでログイン</button></a>
-    </div>
-    <hr>
-    <div id="main-content" style="display: none;">
-        <div>
-            <h2>あなたの再生リスト:</h2>
-            <ul id="playlist-container"></ul>
+    <main class="container">
+        <hgroup>
+            <h1>My YouTube Viewer</h1>
+            <h2>保存した動画を快適に視聴しよう</h2>
+        </hgroup>
+        <div id="auth-status">
+            <p>ようこそ、 <span id="user-name">Guest</span> さん</p>
+            <a href="/auth/google"><button>Googleでログイン</button></a>
         </div>
-        <div>
-            <h2>動画一覧:</h2>
-            <ul id="video-container"></ul>
-        </div>
-        <div>
-            <div id="player"></div>
-        </div>
-    </div>
+
+        <section id="main-content" style="display: none;">
+            <div class="grid">
+                <article>
+                    <h3>再生リスト</h3>
+                    <ul id="playlist-container"></ul>
+                </article>
+                <article>
+                    <h3>動画一覧</h3>
+                    <ul id="video-container"></ul>
+                </article>
+            </div>
+            <article id="player-wrapper">
+                <div id="player"></div>
+            </article>
+        </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
